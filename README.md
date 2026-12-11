@@ -26,4 +26,11 @@ Cleaned the data (removed index columns, missing values and duplicates), then us
 Python, pandas, matplotlib, Jupyter (VS Code)
 
 ## What I learned
-___ (write 2 lines in your own words, for example what surprised you)
+- How to clean a real dataset: removing useless columns, missing values and duplicates.
+- Why one song can appear many times (it is listed under different genres), so I used two tables: one for genre questions and one for song-level questions.
+- How to use groupby and charts to answer questions from data.
+- That a weak correlations is also a finding. Audio features like loudness and danceability explained very little about popularity.
+- That correlation does not not mean cause.
+- How to debug small errors, like a column name typo causing a KeyError.
+- I was surprised that "happy" and "party" genres were as energetic as metal, and that Indian music was much more acoustic than other genres.
+  
